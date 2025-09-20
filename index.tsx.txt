@@ -1,0 +1,9 @@
+// pages/index.tsx
+import type { NextPage } from 'next';
+const Home: NextPage = () => (
+  <>
+    <h1>Добро пожаловать!</h1>
+    <p>Ваше первое приложение на Next.js работает.</p>
+  </>
+);
+export default Home;
